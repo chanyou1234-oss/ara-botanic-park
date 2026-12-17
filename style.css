@@ -41,3 +41,13 @@ header{background:linear-gradient(110deg,#552143,#773354);box-shadow:0 3px 12px 
 @media(max-width:780px){.map-note{font-size:clamp(.44rem,1.8vw,.76rem);-webkit-text-stroke:1.5px #fff}}
 
 .map-label.start{font-size:clamp(.50rem,1.05vw,.84rem)}@media(max-width:780px){.map-label.start{font-size:clamp(.48rem,1.8vw,.78rem)}}
+
+/* Current Ari appears as a welcome companion at the edge of the hero photo. */
+.hero{position:relative;isolation:isolate}
+.hero-ari{position:absolute;z-index:2;left:56.5%;bottom:6px;transform:translateX(-50%);height:clamp(175px,20vw,236px);width:24%;object-fit:contain;object-position:center bottom;pointer-events:none;filter:drop-shadow(0 9px 12px #3a183a66)}
+@media(min-width:781px) and (max-width:1020px){.hero-ari{left:62%;height:185px;width:23%}}
+@media(max-width:780px){.hero-ari{left:auto;right:5%;bottom:4px;transform:none;width:34%;height:180px;max-height:94%}}
+@media(max-width:470px){.hero-ari{width:39%;height:146px;right:6%;bottom:3px}}
+
+/* Keep the welcome copy clear of all five character silhouettes. */
+@media(min-width:1021px){.hero-copy p{max-width:calc(100% - 48px)}}
